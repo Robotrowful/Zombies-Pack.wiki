@@ -10,6 +10,7 @@ Making weapons easier to make for Zombie weaponary and it's 3 crafting tables I'
 These are meant to replace the use of ParentName="BaseHumanMakeableGun". 
 
 ===BaseWonderWeaponGun===
+*statBases: WorkToMake 45000
 *thingCategories Inherit="False": WonderWeapons
 *recipeMaker
 **researchPrerequisite: WonderWorks
@@ -23,6 +24,7 @@ These are meant to replace the use of ParentName="BaseHumanMakeableGun".
 **recipeUsers Inherit="False": Amm-O-Matic
 
 ===BasePackAPunchGun===
+*statBases: WorkToMake 5000
 *thingCategories Inherit="False": PAPWeapons
 *recipeMaker
 **researchPrerequisite: PackAPunch
@@ -32,6 +34,7 @@ These are meant to replace the use of ParentName="BaseHumanMakeableGun".
 '''''As of 1.3. despite saying 500 Silver the actual cost will be 5k Silver making it the intended cost amount'''''
 
 ===BaseWonderAmmoMaticGun===
+*statBases: WorkToMake 23000
 *thingCategories Inherit="False": WonderWeapons
 
 ===BasePAPWonderWeaponGun===
