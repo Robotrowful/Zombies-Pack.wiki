@@ -2,23 +2,27 @@
 [[https://github.com/Robotrowful/Zombie-Weaponry/blob/main/preview.png]]
 __TOC__
 Because I am very Lazy and hate writing <thingCategories /> and <recipeMaker /> constantly, I've made everything easily added onto without much thought.
-=Ranged Weapons Parent Names=
+
+=Custom Weapons=
+Making weapons easier to make for Zombie weaponary and it's 3 crafting tables I've made a selection of Parent names that when used will add code without the hassle to writing the same thing over and over
+
+==Ranged Weapons Parent Names==
 These are meant to replace the use of ParentName="BaseHumanMakeableGun". 
 
-==BaseWonderWeaponGun==
+===BaseWonderWeaponGun===
 *thingCategories Inherit="False": WonderWeapons
 *recipeMaker
 **researchPrerequisite: WonderWorks
 **skillRequirements: Crafting 6
 **recipeUsers Inherit="False": Wond-R-Works
 
-==BaseAmmoMaticGun==
+===BaseAmmoMaticGun===
 *recipeMaker
 **researchPrerequisite: AmmoMatic
 **skillRequirements: Crafting 7
 **recipeUsers Inherit="False": Amm-O-Matic
 
-==BasePackAPunchGun==
+===BasePackAPunchGun===
 *thingCategories Inherit="False": PAPWeapons
 *recipeMaker
 **researchPrerequisite: PackAPunch
@@ -27,12 +31,12 @@ These are meant to replace the use of ParentName="BaseHumanMakeableGun".
 
 '''''As of 1.3. despite saying 500 Silver the actual cost will be 5k Silver making it the intended cost amount'''''
 
-==BaseWonderAmmoMaticGun==
+===BaseWonderAmmoMaticGun===
 *thingCategories Inherit="False": WonderWeapons
 
-==BasePAPWonderWeaponGun==
+===BasePAPWonderWeaponGun===
 *thingCategories Inherit="False": PAPWonderWeapons
 
-=Melee Parent Names=
+==Melee Parent Names==
 Currently no melee weapons currently are supported by Zombie Weaponry. However if requested Parent Names can be incorporated into the mod
 
