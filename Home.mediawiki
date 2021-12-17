@@ -1,7 +1,7 @@
 =Welcome to the Zombie Weaponry wiki!=
 [[https://github.com/Robotrowful/Zombie-Weaponry/blob/main/preview.png]]
 Because I am very Lazy and hate writing <thingCategories /> and <recipeMaker /> constantly, I've made everything easily added onto without much thought.
-
+__TOC__
 =Ranged Weapons Parent Names=
 These are meant to replace the use of ParentName="BaseHumanMakeableGun". 
 
