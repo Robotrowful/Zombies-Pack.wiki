@@ -43,3 +43,14 @@ These are meant to replace the use of ParentName="BaseHumanMakeableGun".
 ==Melee Parent Names==
 Currently no melee weapons currently are supported by Zombie Weaponry. However if requested I can add them into the mod
 
+==Pack a Punch==
+With making a gun Punch-able all you'll need to do as add either BasePackAPunchGun or BasePAPWonderWeaponGun as the parent name and add a gun defname within the cost list:
+
+example:
+ <ThingDef ParentName="BasePackAPunchGun">
+
+ <costList>
+  <Gun_RayGun>1</Gun_RayGun>
+ </costList>
+
+
