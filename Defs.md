@@ -11,6 +11,9 @@
 * `Shot_PAP`
 * `Shot_Wintershowl`
 
+Sounds have been taken from Black ops 1 (Shot_PAP), The mods: [TFA : CoD Zombies Wonder Weapon SWEPs](https://steamcommunity.com/workshop/filedetails/?id=1420540808) & [Thunder Gun SWEP (Sandbox)
+](https://steamcommunity.com/sharedfiles/filedetails/?id=292923863)
+
 ## ThingCategory
 * `WonderWeapons`
 * `PAPWeapons`
@@ -22,6 +25,8 @@
 * `AmmoMatic`
 
 ## Thing
+All weapons used by the mod use one of these five as a parentname=
+
 * `BaseWonderWeaponGun`
 > Uses Thingcategory WonderWeapons <br> Has WonderWorks as researchPrerequisite <br> Has Wond-R-Works as crafting station <br> Default crafting skills is 6 <br> Uses BaseHumanMakeableGun as Parent
 * `BaseAmmoMaticGun`
