@@ -71,3 +71,4 @@ All weapons used by the mod use one of these five as a parentname=
 
 ## Recipe
 * `CodZP_BuyPerkaColas`
+> ResearchPrerequisites is PerkACola<br>RecipeUsers is Perk-A-Cola<br>Job String 'Buying drink'<br> Work amount is 50 <br>fFixedIngredientFilter is Silver
