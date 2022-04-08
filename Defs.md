@@ -18,11 +18,13 @@ Sounds have been taken from Black ops 1 (Shot_PAP), The mods: [TFA : CoD Zombies
 * `WonderWeapons`
 * `PAPWeapons`
 * `PAPWonderWeapons`
+* `PerkaColas`
 
 ## Research 
 * `PackAPunch`
 * `WonderWorks`
 * `AmmoMatic`
+* `PerkACola`
 
 ## Thing
 All weapons used by the mod use one of these five as a parentname=
@@ -39,26 +41,33 @@ All weapons used by the mod use one of these five as a parentname=
 > Uses Thingcategory PAPWonderWeapons <br> Uses BasePackAPunchGun as Parent
 
 ## Damage
-* `ZW_Toxic_Burn`
-* `ZW_Toxic_Bullet`
-* `ZW_Electric`
-* `ZW_Shock`
-* `ZW_Stun_Bullet`
-* `ZW_Frostbite`
-* `RaygunGreenBomb`
+* `CodZP_Toxic_Burn`
+* `CodZP_Toxic_Bullet`
+* `CodZP_Electric`
+* `CodZP_Shock`
+* `CodZP_Stun_Bullet`
+* `CodZP_Frostbite`
+* `CodZP_RaygunGreenBomb`
 > Recoloured Bomb
-* `RaygunRedBomb`
+* `CodZP_RaygunRedBomb`
 > Recoloured Bomb
-* `RaygunYellowBomb`
+* `CodZP_RaygunYellowBomb`
 > Recoloured Bomb <br> Stopping Power 100 <br> ToxicBuildup severity 0.05
+
 ## Hediff
-* `ZW_AcidBurn`
-* `ZW_Electrocute`
+* `CodZP_AcidBurn`
+* `CodZP_Electrocute`
 
 ## WorkGiver
 * `DoBillsPackAPunch`
 * `DoBillsWonderWorks`
 * `DoBillsAmmoMatic`
+* `DoBillsPerkACola`
 
+## Drug
+* `CODZP_PerkAColaBase`
+* `CODZP_MakeablePerkACola`
+> All Drugs use CODZP_MakeablePerkACola as ParentName
 
-***
+## Recipe
+* `CodZP_BuyPerkaColas`
