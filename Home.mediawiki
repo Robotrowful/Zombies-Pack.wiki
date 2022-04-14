@@ -1,2 +1,2 @@
-=Welcome to the Zombie Weaponry wiki!=
-[[https://github.com/Robotrowful/Zombie-Weaponry/blob/main/preview.png]]
+=Welcome to the Call of Duty: Zombie Pack wiki!=
+[[https://github.com/Robotrowful/Zombie-Pack/blob/main/preview.png]]
