@@ -42,8 +42,6 @@ All weapons used by the mod use one of these five as a parentname=
 
 ## Damage
 * `CodZP_Toxic_Burn`
-* `CodZP_Toxic_Bullet`
-* `CodZP_Electric`
 * `CodZP_Shock`
 * `CodZP_Stun_Bullet`
 * `CodZP_Frostbite`
