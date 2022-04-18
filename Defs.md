@@ -16,9 +16,13 @@ Sounds have been taken from Black ops 1 (Shot_PAP), The mods: [TFA : CoD Zombies
 
 ## ThingCategory
 * `WonderWeapons`
+>Label: Wonder Weapons<br>parent: WeaponsRanged
 * `PAPWeapons`
+>Label: Pack A Punch<br>parent: WeaponsRanged
 * `PAPWonderWeapons`
+>Label: Wonder Weapons<br>parent: PAPWeapons
 * `PerkaColas`
+>Label: Perk Colas<br>parent: Drugs
 
 ## Research 
 * `PackAPunch`
