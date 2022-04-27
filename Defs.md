@@ -1,48 +1,45 @@
 
 ## Sound
-* `Interact_Raygun`
-* `Shot_Raygun`
-* `Interact_Raygun2`
-* `Shot_Raygun2`
-* `Interact_Blundergat`
-* `Shot_Blundergat`
-* `Interact_Thundergun`
-* `Shot_Thundergun`
-* `Shot_PAP`
-* `Shot_Wintershowl`
+* `CodZP_Interact_Raygun`
+* `CodZP_Shot_Raygun`
+* `CodZP_Interact_Raygun2`
+* `CodZP_Shot_Raygun2`
+* `CodZP_Interact_Blundergat`
+* `CodZP_Shot_Blundergat`
+* `CodZP_Interact_Thundergun`
+* `CodZP_Shot_Thundergun`
+* `CodZP_Shot_PAP`
+* `CodZP_Shot_Wintershowl`
+* `CodZP_Interact_Wunderwaffe`
+* `CodZP_Shot_Wunderwaffe`
 
 Sounds have been taken from Black ops 1 (Shot_PAP), The mods: [TFA : CoD Zombies Wonder Weapon SWEPs](https://steamcommunity.com/workshop/filedetails/?id=1420540808) & [Thunder Gun SWEP (Sandbox)
 ](https://steamcommunity.com/sharedfiles/filedetails/?id=292923863)
 
 ## ThingCategory
-* `WonderWeapons`
+* `CodZP_WonderWeapons`
 >Label: Wonder Weapons<br>parent: WeaponsRanged
-* `PAPWeapons`
+* `CodZP_PackPunch`
 >Label: Pack A Punch<br>parent: WeaponsRanged
-* `PAPWonderWeapons`
->Label: Wonder Weapons<br>parent: PAPWeapons
-* `PerkaColas`
+* `CodZP_PunchedWonders`
+>Label: Wonder Weapons<br>parent: CodZP_PackPunch
+* `CodZP_PerkaColas`
 >Label: Perk Colas<br>parent: Drugs
 
 ## Research 
-* `PackAPunch`
-* `WonderWorks`
-* `AmmoMatic`
-* `PerkACola`
+* `CodZP_PackAPunch`
+* `CodZP_WonderWorks`
+* `CodZP_AmmoMatic`
+* `CodZP_PerkACola`
 
 ## Thing
 All weapons used by the mod use one of these five as a parentname=
 
-* `BaseWonderWeaponGun`
-> Uses Thingcategory WonderWeapons <br> Has WonderWorks as researchPrerequisite <br> Has Wond-R-Works as crafting station <br> Default crafting skills is 6 <br> Uses BaseHumanMakeableGun as Parent
-* `BaseAmmoMaticGun`
-> Has AmmoMatic as researchPrerequisite <br> Has Amm-O-Matic as crafting station <br> Default crafting skill is 7 <br> Uses BaseHumanMakeableGun as Parent
-* `BasePackAPunchGun`
-> Uses Thingcategory PAPWeapons <br> Has PackAPunch as researchPrerequisite <br> Has Pack-A-Punch as crafting station <br> 5000 Silver crafting cost <br> Uses BaseHumanMakeableGun as Parent
-* `BaseWonderAmmoMaticGun`
-> Uses Thingcategory WonderWeapons <br> Uses BaseAmmoMaticGun Parent
-* `BasePAPWonderWeaponGun`
-> Uses Thingcategory PAPWonderWeapons <br> Uses BasePackAPunchGun as Parent
+* `CodZP_BaseWonderWeaponGun`
+* `CodZP_BaseAmmoMaticGun`
+* `CodZP_BasePackAPunchGun`
+* `CodZP_BaseWonderAmmoMaticGun`
+* `CodZP_BasePAPWonderWeaponGun`
 
 ## Damage
 * `CodZP_Toxic_Burn`
@@ -50,21 +47,18 @@ All weapons used by the mod use one of these five as a parentname=
 * `CodZP_Stun_Bullet`
 * `CodZP_Frostbite`
 * `CodZP_RaygunGreenBomb`
-> Recoloured Bomb
 * `CodZP_RaygunRedBomb`
-> Recoloured Bomb
 * `CodZP_RaygunYellowBomb`
-> Recoloured Bomb <br> Stopping Power 100 <br> ToxicBuildup severity 0.05
 
 ## Hediff
 * `CodZP_AcidBurn`
 * `CodZP_Electrocute`
 
 ## WorkGiver
-* `DoBillsPackAPunch`
-* `DoBillsWonderWorks`
-* `DoBillsAmmoMatic`
-* `DoBillsPerkACola`
+* `CodZP_DoBillsPackAPunch`
+* `CodZP_DoBillsWonderWorks`
+* `CodZP_DoBillsAmmoMatic`
+* `CodZP_DoBillsPerkACola`
 
 ## Drug
 * `CODZP_PerkAColaBase`
@@ -73,4 +67,3 @@ All weapons used by the mod use one of these five as a parentname=
 
 ## Recipe
 * `CodZP_BuyPerkaColas`
-> ResearchPrerequisites is PerkACola<br>RecipeUsers is Perk-A-Cola<br>Job String 'Buying drink'<br> Work amount is 50 <br>FixedIngredientFilter is Silver
