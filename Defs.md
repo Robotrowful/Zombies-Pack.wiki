@@ -1,3 +1,4 @@
+V1.2 updates several Defs and not all are currently listed within this page at the moment
 
 ## Sound
 * `CodZP_Interact_Raygun`
