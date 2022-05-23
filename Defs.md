@@ -1,22 +1,3 @@
-V1.2 updates several Defs and not all are currently listed within this page at the moment
-
-## Sound
-* `CodZP_Interact_Raygun`
-* `CodZP_Shot_Raygun`
-* `CodZP_Interact_Raygun2`
-* `CodZP_Shot_Raygun2`
-* `CodZP_Interact_Blundergat`
-* `CodZP_Shot_Blundergat`
-* `CodZP_Interact_Thundergun`
-* `CodZP_Shot_Thundergun`
-* `CodZP_Shot_PAP`
-* `CodZP_Shot_Wintershowl`
-* `CodZP_Interact_Wunderwaffe`
-* `CodZP_Shot_Wunderwaffe`
-
-Sounds have been taken from Black ops 1 (Shot_PAP), The mods: [TFA : CoD Zombies Wonder Weapon SWEPs](https://steamcommunity.com/workshop/filedetails/?id=1420540808) & [Thunder Gun SWEP (Sandbox)
-](https://steamcommunity.com/sharedfiles/filedetails/?id=292923863)
-
 ## ThingCategory
 * `CodZP_WonderWeapons`
 >Label: Wonder Weapons<br>parent: WeaponsRanged
@@ -36,11 +17,46 @@ Sounds have been taken from Black ops 1 (Shot_PAP), The mods: [TFA : CoD Zombies
 ## Thing
 All weapons used by the mod use one of these five as a parentname=
 
-* `CodZP_BaseWonderWeaponGun`
-* `CodZP_BaseAmmoMaticGun`
+### Wonder weapons
+* `CODZP_BaseWonderWeaponGun`
+> This Parentname is used When creating a generic wonder weapon at the crafting table
+> This will also place the item within the Wonder weapons things category and research.
+* `CODZP_BaseWonderWeaponSharp`
+> This Parentname is used When creating a Sharp Melee Wonder Weapon
+* `CODZP_BaseWonderWeaponBlunt`
+> This Parentname is used When creating a Blunt Melee Wonder Weapon
+
+### Ammo Matic weapons 
+* `CODZP_BaseAmmoMaticGun`
+> This Parentname is used When creating a weapons which can be changed into another weapon.
+> This is place the object within Ammo Matic research.
+* `CODZP_BaseWonderAmmoMaticGun`
+> This Parentname is used when creating a wonder weapons that has both properties of CODZP_BaseAmmoMaticGun & CODZP_BaseWonderWeaponGun
+
+### Pack a punch weapons
 * `CodZP_BasePackAPunchGun`
-* `CodZP_BaseWonderAmmoMaticGun`
-* `CodZP_BasePAPWonderWeaponGun`
+> This Parentname is used when creating you need to create a weapon that uses the pack a punch building.
+> This places the weapon within the pack a punch research and automatically gives the cost list of 5000 Silver. (you'll still need to give it a cost of the item your upgrading from)
+* `CODZP_BasePAPWonderWeaponGun`
+> This Parentname is used when creating a wonder weapon that is being upgraded by the pack a punch machine.
+> this will place the weapon within the Pack a punch > Wonder weapons Thingcategory 
+* `CODZP_BasePAPWonderAmmoMaticGun`
+> This Parentname is used when creating a Pack a punched wonder weapon gun that after created via the Ammo Matic.
+> This will place the weapon within the Pack a punch > Wonder weapons Thingcategory 
+> Will put the weapon behind both Ammo matic and Pack a punch researches 
+* `CODZP_BaseWonderPackAPunchSharp`
+* `CODZP_BaseWonderPackAPunchBlunt`
+
+### Uncraftable weapons
+All weapons used by this Parentname will be uncraftable by default
+
+* `CODZP_BaseUncraftableWonderGun`
+> Will place the Weapon within the wonder weapon Thingcategory & Research
+* `CODZP_BaseUncraftablePackAPunch`
+> Will place the weapon within the pack a punch Thingcategory & Research
+* `CODZP_UncraftablePAPWonderGun`
+> Will place the Weapon within the Pack a punch > wonder weapon Thingcategory
+> Will put the weapon behind both Wonder weapon and Pack a punch researches 
 
 ## Damage
 * `CodZP_Toxic_Burn`
@@ -50,6 +66,7 @@ All weapons used by the mod use one of these five as a parentname=
 * `CodZP_RaygunGreenBomb`
 * `CodZP_RaygunRedBomb`
 * `CodZP_RaygunYellowBomb`
+* `CodZP_WavegunPurpleBomb`
 
 ## Hediff
 * `CodZP_AcidBurn`
@@ -68,3 +85,5 @@ All weapons used by the mod use one of these five as a parentname=
 
 ## Recipe
 * `CodZP_BuyPerkaColas`
+* `CodZP_ZapgunBase`
+* `CodZP_PackZapgunBase`
