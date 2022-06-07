@@ -14,13 +14,16 @@ When installed several weapons become larger then what they would normal be in g
 
 ## Persona Bond Forge
 All Pack a punched weapons can get an Persona version allowing further damage done
->Cross compatible with JectsTools / Enable Oversized Weapons
+>Compatible with JectsTools / Enable Oversized Weapons
 >
->Cross compatible with Royalty DLC
+>Compatible with Royalty DLC
+>
+>Compatible with Persona Bond Forge
+>
+>Compatible with Gunplay
 
 ## Proper Shotguns
 All shotguns become actual shotguns
->compatibility doesn't carry over to Persona bond forge weapons and they behave like normal
 
 ## Royalty DLC
 Adds upgrade melee weapons
