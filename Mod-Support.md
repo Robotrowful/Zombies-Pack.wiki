@@ -4,7 +4,7 @@ These mods have compatibility with this mod, This page will say what each of hap
 ZeusHammer, Plasmasword and Monosword will get a pack a punch upgrade
 
 ## Vanilla Expanded Framework
-When installed will replace all damage defs to deal toxic buildup to acidburn instead
+When installed will replace all damage defs that originaly did toxic build-up will now do acidburn instead
 
 ## Achievements
 Adds additional achievements focused on buildings and the raygun
