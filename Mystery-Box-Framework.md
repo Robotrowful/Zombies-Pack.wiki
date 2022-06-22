@@ -1,4 +1,4 @@
-A framework created by Danimineiro that allows random items to be generated from craft
+A framework created by Danimineiro that allows random items to be generated from crafting at the mystery box
 
 ## ItemReplacerDefs
 
