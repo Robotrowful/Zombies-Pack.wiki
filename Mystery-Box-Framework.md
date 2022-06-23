@@ -58,7 +58,7 @@ Example:
 </allowedStuffs>
 ```
 
-## Patching
+## Patch
 
 ```xml
 <Patch>
