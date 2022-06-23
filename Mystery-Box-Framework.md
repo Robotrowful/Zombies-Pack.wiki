@@ -57,3 +57,27 @@ Example:
 	<Gold>1</Gold>
 </allowedStuffs>
 ```
+
+## Patching
+
+```xml
+<Patch>
+    <Operation Class="PatchOperationFindMod">
+    <mods><li>ModName</li></mods>
+    <match Class="PatchOperationSequence">
+    <operations>
+      <li Class="PatchOperationAdd">
+        <xpath>Defs/MysteryBoxFrameWork.ItemReplacerDef[defName="Replacer_RandomWeapons"]/producedItems</xpath>
+        <value>
+          <DefName>Weight</DefName>
+          <DefName>Weight</DefName>
+          <DefName>Weight</DefName>
+        </value>
+      </li>
+    </operations>
+    </match>
+    </Operation>
+</Patch>
+```
+This simple patch will add new weapon into the Random Weapon bill from this mod 
+All you'll need to change is the ModName, DefName & Weight to suit your needs
