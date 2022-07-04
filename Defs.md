@@ -15,7 +15,7 @@
 * `CodZP_PerkACola`
 
 ## Thing
-All weapons used by the mod use one of these five as a parentname=
+All Weapons use these ParentNames.
 
 ### Wonder weapons
 * `CODZP_BaseWonderWeaponGun`
