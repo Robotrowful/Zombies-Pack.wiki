@@ -1,2 +1,2 @@
 =Welcome to the Call of Duty: Zombie Pack wiki!=
-[[https://github.com/Robotrowful/Zombie-Pack/blob/main/preview.png]]
+[[https://github.com/Robotrowful/Zombie-Pack/blob/main/About/preview.png]]
