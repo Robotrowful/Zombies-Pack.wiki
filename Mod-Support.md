@@ -22,13 +22,13 @@ Adds additional achievements focused on buildings and the raygun
 Several weapons will get bullet trails similar to the colour of the projectile shot
 
 ## Oversized Weapons
+As of rimworld Version 1.4 and onwards. Oversized weapons are now possible without these mods.
 ```
 JecsTools
 Vanilla Expanded Framework
 Enable Oversized Weapons
 ```
 When one of these mods is installed several weapons will be correctly sized
-
 
 ## Proper Shotguns
 When installed it will automatically remove all the burstShotCount from all guns that shoot multiple bullets/pellets and instead will add 
