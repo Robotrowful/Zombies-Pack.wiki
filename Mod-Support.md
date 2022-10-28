@@ -21,15 +21,6 @@ Adds additional achievements focused on buildings and the raygun
 ## Gunplay
 Several weapons will get bullet trails similar to the colour of the projectile shot
 
-## Oversized Weapons
-As of rimworld Version 1.4 and onwards. Oversized weapons are now possible without these mods.
-```
-JecsTools
-Vanilla Expanded Framework
-Enable Oversized Weapons
-```
-When one of these mods is installed several weapons will be correctly sized
-
 ## Proper Shotguns
 When installed it will automatically remove all the burstShotCount from all guns that shoot multiple bullets/pellets and instead will add 
 ```
@@ -38,20 +29,12 @@ Blundergats/Acigat/Magmagats will now shoot 4 pellets
 Raygun Mark 2 Zs & Flame Staffs will now shoot 3 pellets
 Lightning staffs will now shoot 2 pellets 
 ```
-## Persona Bond Forge
-```
-All Pack a punched weapons can get an Persona version allowing further damage done
-Compatible with Royalty DLC
-Compatible with JectsTools / Enable Oversized Weapons
-Compatible with Gunplay
-Compatible with Proper Shotguns
-Compatible with Vanilla Expanded Frameworks
-```
 ## Mystery Box Support
 ```
 Black Ops 3 Weapon Pack
 Black Ops 4 Weapon Pack
 Infinite Warfare Weapon Pack
+Modern Warfare Weapon Pack
 Vanilla Weapons Expanded
 Vanilla Weapons Expanded - Coilguns
 Vanilla Weapons Expanded - Frontier
@@ -66,4 +49,14 @@ Rimsenal - Federation Faction Pack
 Rimsenal - Feral Faction Pack
 Rimsenal - Augmented Vanilla Pack
 Rimmu-Nation²
+Rim-Effect: Core
+Rim-Effect: Drell
+Rim-Effect: N7
+Rim-Effect: Asari and Reapers
+Rim-Effect: Extended Cut
+Cursed Guns
+Vanilla XCOM Plasma Weapons
+Vanilla XCOM Weapons
+Vanilla XCOM Magnetic Weapon
+Vanilla XCOM Chosen Weapons
 ```
