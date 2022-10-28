@@ -59,4 +59,5 @@ Vanilla XCOM Plasma Weapons
 Vanilla XCOM Weapons
 Vanilla XCOM Magnetic Weapon
 Vanilla XCOM Chosen Weapons
+Vanilla XCOM Laser Weapons
 ```
