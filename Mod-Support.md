@@ -6,6 +6,13 @@ Pack a Punch ZeusHammer
 Pack a Punch Plasmasword
 Pack a Punch Monosword
 Silver spoon & Golden spork will gain new sounds
+Axe, War hammer, Zeus hammer, Plasma sword, Mono sword & Psyfocus Staff can be obtained via mysterybox random weapon 
+```
+
+## Biotech DLC
+```
+You can upgrade ToxBomb Launcher to Lethal Dose
+ToxBomb Launcher & Beam Greaser can be obtained via mysterybox random weapon 
 ```
 
 ## Vanilla Expanded Framework
@@ -13,22 +20,14 @@ Silver spoon & Golden spork will gain new sounds
 Acid Weapons will now use Acidburn instead of Toxic buildup
 Frost Weapons will now use Hypothermic Slowdown instead of Hypothermia
 Will gain the new perk cola: Double tap root beer: Deals double damage for a day
-Will oversize weapons Similar to JecsTools
 ```
+
 ## Achievements
 Adds additional achievements focused on buildings and the raygun
 
 ## Gunplay
 Several weapons will get bullet trails similar to the colour of the projectile shot
 
-## Proper Shotguns
-When installed it will automatically remove all the burstShotCount from all guns that shoot multiple bullets/pellets and instead will add 
-```
-Panner shotgun & Carnage will shoot 6 pellets
-Blundergats/Acigat/Magmagats will now shoot 4 pellets
-Raygun Mark 2 Zs & Flame Staffs will now shoot 3 pellets
-Lightning staffs will now shoot 2 pellets 
-```
 ## Mystery Box Support
 ```
 Black Ops 3 Weapon Pack
